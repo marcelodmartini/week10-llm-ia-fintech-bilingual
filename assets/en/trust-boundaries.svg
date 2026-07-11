@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title">
+<rect width="1100" height="520" fill="#f8fafc"/>
+<text id="title" x="550" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Trust-boundary map</text>
+<rect x="70" y="100" width="410" height="250" rx="18" fill="#ecfdf5" stroke="#15803d" stroke-width="3"/>
+<text x="275" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#166534">Trusted zone</text>
+<text x="275" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#0f172a">System rules
+Policy engine
+Tool registry</text>
+<rect x="620" y="100" width="410" height="250" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="825" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#9a3412">Untrusted / semi-trusted zone</text>
+<text x="825" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#0f172a">User
+RAG / documents
+Tool outputs
+Web / attachments</text>
+<line x1="480" y1="225" x2="620" y2="225" stroke="#dc2626" stroke-width="5" stroke-dasharray="10 7"/>
+<text x="550" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#b91c1c">TRUST BOUNDARY</text>
+<rect x="245" y="400" width="610" height="80" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="550" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#1e3a8a">Required controls:
+validation · scopes · redaction · approval</text>
+</svg>
